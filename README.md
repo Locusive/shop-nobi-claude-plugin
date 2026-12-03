@@ -9,6 +9,10 @@ This plugin adds two things to Claude Code:
 
 Search text, selected product identifiers and any requested price limits are sent to api.nobi.ai. Results may include a Nobi click link that forwards to the selling store. Final price, stock and delivery should be checked on that store's site. Some links may earn Nobi a commission; the skill displays a returned disclosure next to the link.
 
+## Search on the web
+
+[Search across stores on Shop Nobi](https://nobi.ai/shop?utm_source=github&utm_medium=plugin_readme&utm_campaign=manual_shop_entry_20261203) to shop directly in your browser. Enter a product, budget, or must-have detail. Some store links may earn Shop Nobi a commission.
+
 ## Install in Claude Code
 
 Run these in your terminal.
