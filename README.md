@@ -51,6 +51,19 @@ Open Cursor's MCP settings to confirm the connection, then ask its agent to sear
 
 Installed connections include a source label: `claude_plugin` for Claude Code and `cursor_plugin` for Cursor. It identifies the package installation link in Nobi analytics, separately from the client name. A copied configuration keeps its label; it does not prove where someone first found Shop Nobi.
 
+## Install in Cline
+
+Shop Nobi offers a public, read-only Streamable HTTP MCP endpoint for product
+listings. It needs no Shop Nobi credentials. With Cline CLI 3.0.76:
+
+```sh
+cline mcp add shop-nobi https://api.nobi.ai/v1/shop/mcp --transport http --yes
+```
+
+The command adds the `shop-nobi` server to Cline's MCP settings. To check the
+registration in isolation, set `CLINE_MCP_SETTINGS_PATH` to a file in a
+temporary directory. Registration does not run a product search or place an order.
+
 ## Product and variant identifiers
 
 Read the live `tools/list` schema before calling a tool. The returned `id` is an opaque Nobi variant identifier, not a Shopify ID or SKU. Nobi `productId` and `variantId`, when exposed, identify our own parent product and selected variant.
