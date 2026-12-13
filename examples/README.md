@@ -5,9 +5,11 @@ Shop Nobi is a product search engine for the best products online, exposed as a 
 - Canonical tool and response reference: https://nobi.ai/shop-nobi-mcp.md
 - Docs: https://docs.nobi.ai/shop-nobi/
 
-Executable recipes and the optional response demo use `?source=framework_example` to identify their configuration in Nobi analytics. It is separate from the client name and stays with copied examples.
+The framework recipes and the optional response demo use `?source=framework_example` to identify their configuration in Nobi analytics. It is separate from the client name and stays with copied examples. The metadata-only JBang example has no usage telemetry.
 
-Each recipe builds a minimal agent that uses Shop Nobi to search products. Swap in any model; these use an OpenAI model only for brevity.
+For a model-free starting point, the [Java/JBang example](jbang/README.md) lists the connector's tool names and input schemas. It requires no API key and never runs a product tool or model.
+
+The framework recipes below build a minimal agent that uses Shop Nobi to search products. Swap in any model; these use an OpenAI model only for brevity.
 
 | Framework | File | Install |
 |---|---|---|
