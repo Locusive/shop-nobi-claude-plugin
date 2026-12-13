@@ -1,0 +1,8 @@
+{
+  "aliases": {
+    "shop-nobi-tools": {
+      "script-ref": "ShopNobiToolInspector.java",
+      "description": "Inspect Shop Nobi MCP tool metadata without a model or product-tool invocation."
+    }
+  }
+}
